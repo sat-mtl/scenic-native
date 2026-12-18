@@ -194,18 +194,19 @@ ApplicationWindow {
             id: loadMenu
             property var names: []
             onAboutToShow: names = SessionStore.list()
+            // The saved sessions, or one disabled "No saved session" row in
+            // their place: left out rather than hidden, as a hidden item
+            // would still take its row in the menu. "" is no valid session
+            // name (SessionStore.validName), so it can stand for that row.
             Repeater {
-                model: loadMenu.names
+                model: loadMenu.names.length > 0 ? loadMenu.names : [""]
                 MenuItem {
                     required property string modelData
-                    text: modelData
+                    enabled: modelData !== ""
+                    text: modelData !== "" ? modelData
+                                           : Translations.t("No saved session")
                     onTriggered: SessionStore.load(modelData)
                 }
-            }
-            MenuItem {
-                enabled: false
-                visible: loadMenu.names.length === 0
-                text: Translations.t("No saved session")
             }
         }
     }

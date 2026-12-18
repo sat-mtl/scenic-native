@@ -51,29 +51,38 @@ Menu {
                 onObjectRemoved: (index, object) => entryMenu.removeMenu(object)
             }
 
-            Repeater {
-                model: entryMenu.modelData.nested ? [] : entryMenu.modelData.devices
-                MenuItem {
-                    required property var modelData
-                    text: modelData.name
-                    onTriggered: root.pickedDevice(entryMenu.modelData.recipe,
-                                                   modelData)
-                }
-            }
-
-            MenuItem {
-                enabled: false
-                visible: entryMenu.modelData.devices.length === 0
-                         && !entryMenu.modelData.typable
-                text: Translations.t("None found")
-            }
-
+            // The rows after the submenus: the devices of a flat entry, then
+            // "None found" when there is nothing to pick, or "Enter a name…"
+            // when the name can be typed. One Repeater, so they keep this
+            // order; and a row that does not apply is left out, not hidden,
+            // as a hidden item would still take its row in the menu.
             // A source that is not broadcasting yet cannot be discovered, and
             // discovery can fail outright: naming one by hand must stay possible.
-            MenuItem {
-                visible: entryMenu.modelData.typable
-                text: Translations.t("Enter a name…")
-                onTriggered: root.picked(entryMenu.modelData.recipe)
+            readonly property var rows: {
+                const e = entryMenu.modelData
+                const rows = e.nested ? [] : e.devices.map(dev => ({ kind: "device", dev }))
+                if (e.typable)
+                    rows.push({ kind: "type" })
+                else if (e.devices.length === 0)
+                    rows.push({ kind: "none" })
+                return rows
+            }
+
+            Repeater {
+                model: entryMenu.rows
+                MenuItem {
+                    required property var modelData
+                    enabled: modelData.kind !== "none"
+                    text: modelData.kind === "device" ? modelData.dev.name
+                        : modelData.kind === "type" ? Translations.t("Enter a name…")
+                        : Translations.t("None found")
+                    onTriggered: {
+                        if (modelData.kind === "device")
+                            root.pickedDevice(entryMenu.modelData.recipe, modelData.dev)
+                        else
+                            root.picked(entryMenu.modelData.recipe)
+                    }
+                }
             }
         }
         onObjectAdded: (index, object) => root.insertMenu(index, object)
