@@ -8,30 +8,21 @@ Builds for Linux (AppImage), macOS and Windows are on the
 
 ## GStreamer
 
-Scenic uses the GStreamer installed on the computer, version 1.26 or later.
-Without it, the test pattern, test tone, audio files, GStreamer pipelines and
-WebRTC are unavailable; everything else works.
+The packages include GStreamer, with WebRTC (gst-plugins-rs), H.264 and
+Opus: there is nothing else to install. Scenic uses its own copy rather than
+any GStreamer installed on the computer.
 
-WebRTC also needs the `rswebrtc` plugin of gst-plugins-rs (`webrtcsink`,
-`webrtcsrc`), and H.264 and Opus support. To check an installation:
+To use the computer's GStreamer instead, for instance for plugins of its
+own, start Scenic with the environment variable `SCORE_SYSTEM_GSTREAMER=1`.
+It then needs version 1.26 or later; WebRTC also needs the `rswebrtc` plugin
+of gst-plugins-rs (`webrtcsink`, `webrtcsrc`). To check an installation:
 
 ```sh
 gst-inspect-1.0 webrtcsink
 ```
 
-- **macOS:** install the *runtime* package from
-  [gstreamer.freedesktop.org](https://gstreamer.freedesktop.org/download/).
-  It installs `GStreamer.framework` in `/Library/Frameworks`, where Scenic
-  finds it, and includes WebRTC and H.264.
-- **Windows:** install the *MSVC 64-bit runtime* from the same page, with the
-  complete set of plugins, then add its `bin` folder (for instance
-  `C:\Program Files\gstreamer\1.0\msvc_x86_64\bin`) to the `PATH`
-  environment variable, so that Scenic finds it.
-- **Linux:** install GStreamer and its plugins from your distribution
-  (packages such as `gstreamer1.0-plugins-base`, `-good`, `-bad`, `-ugly`
-  and `gstreamer1.0-libav`). WebRTC needs gst-plugins-rs, which not every
-  distribution packages; it can be built from source, or used from a
-  GStreamer build that includes it.
+Run from source, Scenic uses the computer's GStreamer; see
+[Development](development.md).
 
 ## NDI®
 

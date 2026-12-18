@@ -6,7 +6,8 @@ gst-plugins-rs's `gst-webrtc-signalling-server`, as Scenic 5, aiguille and the
 `gstwebrtc-api` web client do. Media then flows directly between peers, or
 through a TURN server when they cannot reach each other.
 
-WebRTC needs GStreamer 1.26 or later with gst-plugins-rs; see
+The packages include everything WebRTC needs. Run from source, it needs
+GStreamer 1.26 or later with gst-plugins-rs; see
 [Installation](installation.md).
 
 ## Connecting

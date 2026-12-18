@@ -147,67 +147,40 @@ msgstr ""
 
 #: src/installation.md:11
 msgid ""
-"Scenic uses the GStreamer installed on the computer, version 1.26 or later. "
-"Without it, the test pattern, test tone, audio files, GStreamer pipelines "
-"and WebRTC are unavailable; everything else works."
+"The packages include GStreamer, with WebRTC (gst-plugins-rs), H.264 and "
+"Opus: there is nothing else to install. Scenic uses its own copy rather than "
+"any GStreamer installed on the computer."
 msgstr ""
-"Scenic utilise le GStreamer installé sur l'ordinateur, en version 1.26 ou "
-"plus récente. Sans lui, la mire, le signal de test audio, les fichiers "
-"audio, les pipelines GStreamer et WebRTC sont indisponibles ; tout le reste "
-"fonctionne."
+"Les paquets incluent GStreamer, avec WebRTC (gst-plugins-rs), H.264 et "
+"Opus : il n'y a rien d'autre à installer. Scenic utilise sa propre copie "
+"plutôt qu'un GStreamer installé sur l'ordinateur."
 
 #: src/installation.md:15
 msgid ""
-"WebRTC also needs the `rswebrtc` plugin of gst-plugins-rs (`webrtcsink`, "
-"`webrtcsrc`), and H.264 and Opus support. To check an installation:"
+"To use the computer's GStreamer instead, for instance for plugins of its "
+"own, start Scenic with the environment variable `SCORE_SYSTEM_GSTREAMER=1`. "
+"It then needs version 1.26 or later; WebRTC also needs the `rswebrtc` plugin "
+"of gst-plugins-rs (`webrtcsink`, `webrtcsrc`). To check an installation:"
 msgstr ""
-"WebRTC demande aussi le greffon `rswebrtc` de gst-plugins-rs (`webrtcsink`, "
-"`webrtcsrc`), ainsi que la prise en charge de H.264 et d'Opus. Pour vérifier "
-"une installation :"
+"Pour utiliser plutôt le GStreamer de l'ordinateur, par exemple pour des "
+"greffons qui lui sont propres, lancez Scenic avec la variable "
+"d'environnement `SCORE_SYSTEM_GSTREAMER=1`. Il faut alors la version 1.26 ou "
+"plus récente ; WebRTC demande aussi le greffon `rswebrtc` de gst-plugins-rs "
+"(`webrtcsink`, `webrtcsrc`). Pour vérifier une installation :"
 
-#: src/installation.md:22
+#: src/installation.md:24
 msgid ""
-"**macOS:** install the _runtime_ package from [gstreamer.freedesktop.org]"
-"(https://gstreamer.freedesktop.org/download/). It installs "
-"`GStreamer.framework` in `/Library/Frameworks`, where Scenic finds it, and "
-"includes WebRTC and H.264."
+"Run from source, Scenic uses the computer's GStreamer; see [Development]"
+"(development.md)."
 msgstr ""
-"**macOS :** installez le paquet _runtime_ de [gstreamer.freedesktop.org]"
-"(https://gstreamer.freedesktop.org/download/). Il installe "
-"`GStreamer.framework` dans `/Library/Frameworks`, où Scenic le trouve, et "
-"inclut WebRTC et H.264."
+"Lancé depuis les sources, Scenic utilise le GStreamer de l'ordinateur ; voir "
+"[Développement](development.md)."
 
-#: src/installation.md:26
-msgid ""
-"**Windows:** install the _MSVC 64-bit runtime_ from the same page, with the "
-"complete set of plugins, then add its `bin` folder (for instance `C:"
-"\\Program Files\\gstreamer\\1.0\\msvc_x86_64\\bin`) to the `PATH` "
-"environment variable, so that Scenic finds it."
-msgstr ""
-"**Windows :** installez le _runtime MSVC 64 bits_ depuis la même page, avec "
-"l'ensemble complet des greffons, puis ajoutez son dossier `bin` (par exemple "
-"`C:\\Program Files\\gstreamer\\1.0\\msvc_x86_64\\bin`) à la variable "
-"d'environnement `PATH`, pour que Scenic le trouve."
-
-#: src/installation.md:30
-msgid ""
-"**Linux:** install GStreamer and its plugins from your distribution "
-"(packages such as `gstreamer1.0-plugins-base`, `-good`, `-bad`, `-ugly` and "
-"`gstreamer1.0-libav`). WebRTC needs gst-plugins-rs, which not every "
-"distribution packages; it can be built from source, or used from a GStreamer "
-"build that includes it."
-msgstr ""
-"**Linux :** installez GStreamer et ses greffons depuis votre distribution "
-"(paquets tels que `gstreamer1.0-plugins-base`, `-good`, `-bad`, `-ugly` et "
-"`gstreamer1.0-libav`). WebRTC demande gst-plugins-rs, que toutes les "
-"distributions ne fournissent pas ; on peut le compiler, ou utiliser une "
-"version de GStreamer qui l'inclut."
-
-#: src/installation.md:36
+#: src/installation.md:27
 msgid "NDI®"
 msgstr ""
 
-#: src/installation.md:38
+#: src/installation.md:29
 msgid ""
 "The NDI® source and destination need the NDI runtime, from [ndi.video]"
 "(https://ndi.video/tools/)."
@@ -215,11 +188,11 @@ msgstr ""
 "La source et la destination NDI® demandent le runtime NDI, disponible sur "
 "[ndi.video](https://ndi.video/tools/)."
 
-#: src/installation.md:41
+#: src/installation.md:32
 msgid "From source"
 msgstr "Depuis les sources"
 
-#: src/installation.md:43
+#: src/installation.md:34
 msgid "See [Development](development.md)."
 msgstr "Voir [Développement](development.md)."
 
@@ -458,22 +431,24 @@ msgstr ""
 
 #: src/telepresence.md:9
 msgid ""
-"WebRTC needs GStreamer 1.26 or later with gst-plugins-rs; see [Installation]"
+"The packages include everything WebRTC needs. Run from source, it needs "
+"GStreamer 1.26 or later with gst-plugins-rs; see [Installation]"
 "(installation.md)."
 msgstr ""
-"WebRTC demande GStreamer 1.26 ou plus récent avec gst-plugins-rs ; voir "
+"Les paquets incluent tout ce dont WebRTC a besoin. Lancé depuis les sources, "
+"il demande GStreamer 1.26 ou plus récent avec gst-plugins-rs ; voir "
 "[Installation](installation.md)."
 
-#: src/telepresence.md:12
+#: src/telepresence.md:13
 msgid "Connecting"
 msgstr "Se connecter"
 
-#: src/telepresence.md:14
+#: src/telepresence.md:15
 msgid "Run a signalling server, or get the address of one:"
 msgstr ""
 "Lancez un serveur de signalisation, ou obtenez l'adresse d'un serveur :"
 
-#: src/telepresence.md:20
+#: src/telepresence.md:21
 msgid ""
 "In **Settings**, set the **Signalling server** (e.g. `ws://"
 "192.168.1.20:8443`) and a **Peer name**, which other peers see."
@@ -482,15 +457,15 @@ msgstr ""
 "`ws://192.168.1.20:8443`) et un **Nom du poste**, que voient les autres "
 "postes."
 
-#: src/telepresence.md:22
+#: src/telepresence.md:23
 msgid "Open the **Peers** panel and click **Connect**."
 msgstr "Ouvrez le panneau **Postes** et cliquez sur **Connecter**."
 
-#: src/telepresence.md:24
+#: src/telepresence.md:25
 msgid "Publishing"
 msgstr "Publier"
 
-#: src/telepresence.md:26
+#: src/telepresence.md:27
 msgid ""
 "Under **Publish**, **Video** and **Audio** each add a destination to the "
 "matrix. Whatever is connected to it is sent to the peers that subscribe. The "
@@ -502,15 +477,15 @@ msgstr ""
 "destinations **Publier en WebRTC** du menu **+ Destinations** font de même, "
 "avec un nom de flux de votre choix."
 
-#: src/telepresence.md:31
+#: src/telepresence.md:32
 msgid "Video is sent as H.264 and audio as stereo Opus."
 msgstr "La vidéo est envoyée en H.264 et l'audio en Opus stéréo."
 
-#: src/telepresence.md:33
+#: src/telepresence.md:34
 msgid "Subscribing"
 msgstr "S'abonner"
 
-#: src/telepresence.md:35
+#: src/telepresence.md:36
 msgid ""
 "The **Peers** panel lists the streams published on the server. **+** on a "
 "stream adds it to the matrix as a source."
@@ -518,58 +493,58 @@ msgstr ""
 "Le panneau **Postes** liste les flux publiés sur le serveur. **+** sur un "
 "flux l'ajoute à la matrice comme source."
 
-#: src/telepresence.md:38
+#: src/telepresence.md:39
 msgid "STUN and TURN"
 msgstr "STUN et TURN"
 
-#: src/telepresence.md:40
+#: src/telepresence.md:41
 msgid "When peers are on different networks, set these in **Settings**:"
 msgstr ""
 "Quand les postes sont sur des réseaux différents, renseignez ceci dans "
 "**Réglages** :"
 
-#: src/telepresence.md:42
+#: src/telepresence.md:43
 msgid "Setting"
 msgstr "Réglage"
 
-#: src/telepresence.md:42
+#: src/telepresence.md:43
 msgid "Example"
 msgstr "Exemple"
 
-#: src/telepresence.md:42
+#: src/telepresence.md:43
 msgid "Notes"
 msgstr "Remarques"
 
-#: src/telepresence.md:44 src/browser.md:49
+#: src/telepresence.md:45 src/browser.md:49
 msgid "STUN server"
 msgstr "Serveur STUN"
 
-#: src/telepresence.md:44
+#: src/telepresence.md:45
 msgid "`stun://stun.example.org:3478`"
 msgstr ""
 
-#: src/telepresence.md:44
+#: src/telepresence.md:45
 msgid "Empty: GStreamer's default, `stun://stun.l.google.com:19302`"
 msgstr ""
 "Vide : la valeur par défaut de GStreamer, `stun://stun.l.google.com:19302`"
 
-#: src/telepresence.md:45
+#: src/telepresence.md:46
 msgid "TURN server"
 msgstr "Serveur TURN"
 
-#: src/telepresence.md:45
+#: src/telepresence.md:46
 msgid "`turn://turn.example.org:3478`"
 msgstr ""
 
-#: src/telepresence.md:45
+#: src/telepresence.md:46
 msgid "`turns://` for TURN over TLS. Empty: no relay"
 msgstr "`turns://` pour TURN sur TLS. Vide : pas de relais"
 
-#: src/telepresence.md:46
+#: src/telepresence.md:47
 msgid "TURN username, password"
 msgstr "Identifiant et mot de passe TURN"
 
-#: src/telepresence.md:48
+#: src/telepresence.md:49
 msgid ""
 "They apply to WebRTC nodes created afterwards; to apply them to existing "
 "nodes, recreate them or reload the session. The credentials are stored in "
@@ -579,11 +554,11 @@ msgstr ""
 "nœuds existants, recréez-les ou rechargez la session. Les identifiants sont "
 "conservés dans le fichier de réglages, jamais dans les sessions."
 
-#: src/telepresence.md:52
+#: src/telepresence.md:53
 msgid "Limits"
 msgstr "Limites"
 
-#: src/telepresence.md:54
+#: src/telepresence.md:55
 msgid ""
 "The signalling server is not authenticated: anyone who can reach it can list "
 "and watch the streams. Run it on a trusted network."
@@ -592,11 +567,11 @@ msgstr ""
 "joindre peut lister et regarder les flux. Faites-le tourner sur un réseau de "
 "confiance."
 
-#: src/telepresence.md:56
+#: src/telepresence.md:57
 msgid "Only static TURN credentials are supported."
 msgstr "Seuls les identifiants TURN fixes sont pris en charge."
 
-#: src/telepresence.md:57
+#: src/telepresence.md:58
 msgid ""
 "The **Peers** panel lists streams from a plain `ws://host:port` signalling "
 "server. WebRTC nodes created by hand (the **WebRTC Publish** destinations) "
