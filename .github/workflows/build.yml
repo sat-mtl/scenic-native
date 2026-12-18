@@ -44,6 +44,8 @@ jobs:
         id: score
         uses: ossia/actions/custom-score-build@master
         with:
+          # TMP: validation of the GStreamer bundle
+          score-ref: feat/gstreamer-newer-glib
           cmake-options: >
             -DSCORE_ENABLE_ADDONS=score-addon-ndi,score-addon-ltc,score-addon-videoio,score-addon-sysinfo
             -DSCORE_DISABLE_PLUGINS=score-plugin-faust,score-plugin-jit,score-plugin-vst,score-plugin-vst3,score-plugin-clap,score-plugin-lv2,score-plugin-pd,score-plugin-ysfx,score-plugin-controlsurface,score-plugin-spline3d,score-plugin-recording,score-plugin-nodal,score-plugin-spline,score-plugin-mapping,score-plugin-threedim
@@ -91,7 +93,7 @@ jobs:
           retention-days: 7
 
       - name: Package
-        uses: ossia/actions/package-custom-app@master
+        uses: ossia/actions/package-custom-app@feat/bundle-gstreamer
         with:
           output-path: packages
           app-name: "Scenic Native Pro"
@@ -108,6 +110,11 @@ jobs:
           app-png: "resources/scenic.png"
           app-icns: "resources/scenic.icns"
           app-ico: "resources/scenic.ico"
+          # GStreamer ships in the package: WebRTC needs gst-plugins-rs and
+          # 1.26 or later, which most computers do not have
+          bundle-gstreamer: true
+          # TMP: validation of the GStreamer bundle
+          score-ref: feat/gstreamer-newer-glib
           macos-certificate-base64: ${{ secrets.MAC_CERT_B64 }}
           macos-certificate-password: ${{ secrets.MAC_CERT_PASSWORD }}
           macos-notarize-team-id: ${{ secrets.MAC_NOTARIZE_TEAM_ID }}
