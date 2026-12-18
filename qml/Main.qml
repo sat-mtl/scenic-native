@@ -149,7 +149,7 @@ ApplicationWindow {
     }
 
     // ---- menus of the matrix toolbar ----
-    Menu {
+    ScenicMenu {
         id: sourceMenu
         Instantiator {
             model: mainWindow.sourceGroups
@@ -164,7 +164,7 @@ ApplicationWindow {
         }
     }
 
-    Menu {
+    ScenicMenu {
         id: destMenu
         Instantiator {
             model: mainWindow.destGroups
@@ -179,7 +179,7 @@ ApplicationWindow {
         }
     }
 
-    Menu {
+    ScenicMenu {
         id: sessionMenu
         MenuItem {
             text: Translations.t("New session")
@@ -189,7 +189,7 @@ ApplicationWindow {
             text: Translations.t("Save…")
             onTriggered: saveDialog.open()
         }
-        Menu {
+        ScenicMenu {
             title: Translations.t("Load")
             id: loadMenu
             property var names: []

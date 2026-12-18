@@ -12,7 +12,7 @@ import Scenic
 //
 // Submenus are created with Instantiator and insertMenu: a Repeater can only
 // add items, and a Menu is not an item.
-Menu {
+ScenicMenu {
     id: root
 
     required property var group
@@ -26,7 +26,7 @@ Menu {
 
     Instantiator {
         model: root.deviceEntries
-        delegate: Menu {
+        delegate: ScenicMenu {
             id: entryMenu
             required property var modelData
             title: modelData.recipe.label

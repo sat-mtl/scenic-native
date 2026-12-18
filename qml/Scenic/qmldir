@@ -28,6 +28,7 @@ CreateNodeDialog 1.0 Components/CreateNodeDialog.qml
 ToastOverlay 1.0 Components/ToastOverlay.qml
 NavRail 1.0 Components/NavRail.qml
 StatusBar 1.0 Components/StatusBar.qml
+ScenicMenu 1.0 Components/ScenicMenu.qml
 ScenicMenuButton 1.0 Components/ScenicMenuButton.qml
 FieldEditor 1.0 Components/FieldEditor.qml
 ScenicSlider 1.0 Components/ScenicSlider.qml

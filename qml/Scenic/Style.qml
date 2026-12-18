@@ -42,4 +42,7 @@ QtObject {
     readonly property int fontSize: 13
     readonly property int fontSizeSmall: 11
     readonly property int fontSizeLarge: 16
+
+    // A menu grows to its widest entry, up to this; past it, entries elide.
+    readonly property int menuMaxWidth: 480
 }
