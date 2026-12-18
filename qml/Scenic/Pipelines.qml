@@ -37,6 +37,26 @@ QtObject {
         return s
     }
 
+    //! An H.264 encoder for a WebRTC publication, encoding once for every
+    //! viewer at a fixed bitrate in kbit/s, with what WebRTC needs: no
+    //! B-frames, no reordering delay, a keyframe every 2 s at 30 fps for the
+    //! viewers who join late, and the most compatible profile the encoder
+    //! makes. VideoToolbox makes no constrained-baseline, hence the list.
+    function h264Encoder(kind, kbps) {
+        const b = Math.max(100, Number(kbps) || 4000)
+        const enc = {
+            x264: "x264enc tune=zerolatency speed-preset=veryfast bframes=0 key-int-max=60 bitrate=" + b,
+            vtenc: "vtenc_h264 realtime=true allow-frame-reordering=false max-keyframe-interval=60 bitrate=" + b,
+            nvenc: "nvautogpuh264enc zerolatency=true bframes=0 gop-size=60 rc-mode=cbr bitrate=" + b,
+            va: "vah264enc b-frames=0 key-int-max=60 rate-control=cbr bitrate=" + b,
+            mf: "mfh264enc low-latency=true gop-size=60 bitrate=" + b
+        }[kind]
+        if (!enc)
+            return ""
+        return enc + " ! video/x-h264,profile=(string){constrained-baseline,baseline,main}"
+                   + " ! h264parse config-interval=-1"
+    }
+
     //! A GStreamer device with a video appsink or appsrc named "video".
     function gstVideo(pipeline, w, h) {
         return { Pipeline: pipeline, Width: w ?? 1280, Height: h ?? 720,

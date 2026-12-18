@@ -482,10 +482,32 @@ msgid "Video is sent as H.264 and audio as stereo Opus."
 msgstr "La vidéo est envoyée en H.264 et l'audio en Opus stéréo."
 
 #: src/telepresence.md:34
+msgid ""
+"The **Video encoder** setting of a video destination chooses how. With "
+"**Automatic**, the default, each viewer gets an encoding of their own, whose "
+"bitrate adapts to their connection. The other choices, x264 or the "
+"computer's hardware encoder (VideoToolbox on macOS, NVIDIA NVENC, VA-API on "
+"Linux, Media Foundation on Windows), encode once for every viewer at the "
+"**Bitrate** given: the computer's load no longer grows with the number of "
+"viewers, but a viewer with a slow connection gets the same stream as the "
+"others. On macOS, Automatic encodes with x264: GStreamer cannot yet do so "
+"with VideoToolbox."
+msgstr ""
+"Le réglage **Encodeur vidéo** d'une destination vidéo choisit comment. Avec "
+"**Automatique**, le réglage par défaut, chaque spectateur reçoit son propre "
+"encodage, dont le débit s'adapte à sa connexion. Les autres choix, x264 ou "
+"l'encodeur matériel de l'ordinateur (VideoToolbox sur macOS, NVIDIA NVENC, "
+"VA-API sur Linux, Media Foundation sur Windows), encodent une seule fois pour "
+"tous les spectateurs au **Débit** indiqué : la charge de l'ordinateur ne "
+"croît plus avec le nombre de spectateurs, mais un spectateur à la connexion "
+"lente reçoit le même flux que les autres. Sur macOS, Automatique encode avec "
+"x264 : GStreamer ne sait pas encore le faire avec VideoToolbox."
+
+#: src/telepresence.md:43
 msgid "Subscribing"
 msgstr "S'abonner"
 
-#: src/telepresence.md:36
+#: src/telepresence.md:45
 msgid ""
 "The **Peers** panel lists the streams published on the server. **+** on a "
 "stream adds it to the matrix as a source."
@@ -493,58 +515,58 @@ msgstr ""
 "Le panneau **Postes** liste les flux publiés sur le serveur. **+** sur un "
 "flux l'ajoute à la matrice comme source."
 
-#: src/telepresence.md:39
+#: src/telepresence.md:48
 msgid "STUN and TURN"
 msgstr "STUN et TURN"
 
-#: src/telepresence.md:41
+#: src/telepresence.md:50
 msgid "When peers are on different networks, set these in **Settings**:"
 msgstr ""
 "Quand les postes sont sur des réseaux différents, renseignez ceci dans "
 "**Réglages** :"
 
-#: src/telepresence.md:43
+#: src/telepresence.md:52
 msgid "Setting"
 msgstr "Réglage"
 
-#: src/telepresence.md:43
+#: src/telepresence.md:52
 msgid "Example"
 msgstr "Exemple"
 
-#: src/telepresence.md:43
+#: src/telepresence.md:52
 msgid "Notes"
 msgstr "Remarques"
 
-#: src/telepresence.md:45 src/browser.md:49
+#: src/telepresence.md:54 src/browser.md:49
 msgid "STUN server"
 msgstr "Serveur STUN"
 
-#: src/telepresence.md:45
+#: src/telepresence.md:54
 msgid "`stun://stun.example.org:3478`"
 msgstr ""
 
-#: src/telepresence.md:45
+#: src/telepresence.md:54
 msgid "Empty: GStreamer's default, `stun://stun.l.google.com:19302`"
 msgstr ""
 "Vide : la valeur par défaut de GStreamer, `stun://stun.l.google.com:19302`"
 
-#: src/telepresence.md:46
+#: src/telepresence.md:55
 msgid "TURN server"
 msgstr "Serveur TURN"
 
-#: src/telepresence.md:46
+#: src/telepresence.md:55
 msgid "`turn://turn.example.org:3478`"
 msgstr ""
 
-#: src/telepresence.md:46
+#: src/telepresence.md:55
 msgid "`turns://` for TURN over TLS. Empty: no relay"
 msgstr "`turns://` pour TURN sur TLS. Vide : pas de relais"
 
-#: src/telepresence.md:47
+#: src/telepresence.md:56
 msgid "TURN username, password"
 msgstr "Identifiant et mot de passe TURN"
 
-#: src/telepresence.md:49
+#: src/telepresence.md:58
 msgid ""
 "They apply to WebRTC nodes created afterwards; to apply them to existing "
 "nodes, recreate them or reload the session. The credentials are stored in "
@@ -554,11 +576,11 @@ msgstr ""
 "nœuds existants, recréez-les ou rechargez la session. Les identifiants sont "
 "conservés dans le fichier de réglages, jamais dans les sessions."
 
-#: src/telepresence.md:53
+#: src/telepresence.md:62
 msgid "Limits"
 msgstr "Limites"
 
-#: src/telepresence.md:55
+#: src/telepresence.md:64
 msgid ""
 "The signalling server is not authenticated: anyone who can reach it can list "
 "and watch the streams. Run it on a trusted network."
@@ -567,11 +589,11 @@ msgstr ""
 "joindre peut lister et regarder les flux. Faites-le tourner sur un réseau de "
 "confiance."
 
-#: src/telepresence.md:57
+#: src/telepresence.md:66
 msgid "Only static TURN credentials are supported."
 msgstr "Seuls les identifiants TURN fixes sont pris en charge."
 
-#: src/telepresence.md:58
+#: src/telepresence.md:67
 msgid ""
 "The **Peers** panel lists streams from a plain `ws://host:port` signalling "
 "server. WebRTC nodes created by hand (the **WebRTC Publish** destinations) "

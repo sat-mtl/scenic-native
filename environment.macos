@@ -2,6 +2,7 @@
 # GStreamer's vtenc_h264 cannot produce yet: it asks VideoToolbox for Baseline,
 # so webrtcsink's codec discovery fails and video is never published.
 # https://gitlab.freedesktop.org/gstreamer/gstreamer/-/issues/4232, fixed by
-# merge request 8493 (not in 1.28). Until then x264 encodes instead; a pipeline
-# naming vtenc_h264 still gets it.
+# merge request 8493 (not in 1.28). Until then x264 encodes instead. The
+# VideoToolbox choice of the WebRTC video destination's encoder names vtenc_h264,
+# which ranks do not affect: it still gets it.
 GST_PLUGIN_FEATURE_RANK=vtenc_h264:NONE,vtenc_h264_hw:NONE
