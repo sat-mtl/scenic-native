@@ -351,7 +351,15 @@ ApplicationWindow {
         standardButtons: Dialog.Save | Dialog.Cancel
         onAccepted: if (saveName.text.length > 0) SessionStore.save(saveName.text)
         // pre-filled with the current name, selected so that typing replaces it
-        onOpened: { saveName.forceActiveFocus(); saveName.selectAll() }
+        onOpened: {
+            // Qt's own button texts are not translated: there is no QTranslator
+            const save = standardButton(Dialog.Save)
+            if (save) save.text = Qt.binding(() => Translations.t("Save"))
+            const cancel = standardButton(Dialog.Cancel)
+            if (cancel) cancel.text = Qt.binding(() => Translations.t("Cancel"))
+            saveName.forceActiveFocus()
+            saveName.selectAll()
+        }
         TextField {
             id: saveName
             width: 240
