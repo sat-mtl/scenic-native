@@ -35,7 +35,12 @@ Dialog {
     }
     onOpened: {
         const ok = standardButton(Dialog.Ok)
-        if (ok) ok.enabled = Qt.binding(() => dialog.valid)
+        if (ok) {
+            ok.enabled = Qt.binding(() => dialog.valid)
+            ok.text = Qt.binding(() => Translations.t("OK"))
+        }
+        const cancel = standardButton(Dialog.Cancel)
+        if (cancel) cancel.text = Qt.binding(() => Translations.t("Cancel"))
     }
 
     background: Rectangle {
