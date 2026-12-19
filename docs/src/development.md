@@ -132,3 +132,20 @@ msgmerge --update po/fr.po po/messages.pot
 ```
 
 then translate the new and fuzzy entries of `po/fr.po`.
+
+The screenshots of [Getting started](getting-started.md) and
+[Connecting computers](connecting.md) are taken from a package, in each
+language, by `tools/scenarios/docs-shots.qml`:
+
+```sh
+tools/docs-screenshots.sh <extracted AppImage folder> en
+tools/docs-screenshots.sh <extracted AppImage folder> fr
+```
+
+It writes `docs/src/images/guide/<language>/`, and needs Xvfb, xdotool,
+ImageMagick and `gst-webrtc-signalling-server`. The window is drawn on a
+private Xvfb display, with no access to the desktop's session. The script
+simulates the second computer, studio-b. Retake them when the interface
+changes; if a step's buttons move, so must the numbered callouts, whose
+positions are at the end of the script. The diagram, `connecting.svg`, is
+drawn by hand, one file per language.

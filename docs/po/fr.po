@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Scenic Native\n"
-"POT-Creation-Date: 2026-10-07T05:06:17Z\n"
+"POT-Creation-Date: 2026-12-19T17:33:14Z\n"
 "PO-Revision-Date: 2026-10-07T03:24:05Z\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
@@ -23,23 +23,31 @@ msgstr "Introduction"
 msgid "Installation"
 msgstr "Installation"
 
-#: src/SUMMARY.md:6 src/usage.md:1
+#: src/SUMMARY.md:6 src/getting-started.md:1
+msgid "Getting started"
+msgstr "Premiers pas"
+
+#: src/SUMMARY.md:7 src/connecting.md:1
+msgid "Connecting computers"
+msgstr "Relier des ordinateurs"
+
+#: src/SUMMARY.md:8 src/usage.md:1
 msgid "Using Scenic"
 msgstr "Utiliser Scenic"
 
-#: src/SUMMARY.md:7 src/telepresence.md:1
+#: src/SUMMARY.md:9 src/telepresence.md:1
 msgid "Telepresence"
 msgstr "Téléprésence"
 
-#: src/SUMMARY.md:8 src/browser.md:1
+#: src/SUMMARY.md:10 src/browser.md:1
 msgid "Streaming to a browser"
 msgstr "Diffuser vers un navigateur"
 
-#: src/SUMMARY.md:9 src/nodes.md:1
+#: src/SUMMARY.md:11 src/nodes.md:1
 msgid "Node types"
 msgstr "Types de nœuds"
 
-#: src/SUMMARY.md:10 src/development.md:1
+#: src/SUMMARY.md:12 src/development.md:1
 msgid "Development"
 msgstr "Développement"
 
@@ -126,6 +134,16 @@ msgstr "Chaque modification peut être annulée."
 msgid "The interface is available in English and French."
 msgstr "L'interface est disponible en anglais et en français."
 
+#: src/intro.md:29
+msgid ""
+"New to Scenic? [Getting started](getting-started.md) takes you through a "
+"first session, and [Connecting computers](connecting.md) through sending "
+"images and sound to another computer."
+msgstr ""
+"Vous découvrez Scenic ? [Premiers pas](getting-started.md) vous guide dans "
+"une première session, et [Relier des ordinateurs](connecting.md) dans "
+"l'envoi d'images et de son à un autre ordinateur."
+
 #: src/installation.md:3
 msgid "Packages"
 msgstr "Paquets"
@@ -195,6 +213,815 @@ msgstr "Depuis les sources"
 #: src/installation.md:34
 msgid "See [Development](development.md)."
 msgstr "Voir [Développement](development.md)."
+
+#: src/getting-started.md:3
+msgid ""
+"This guide takes you through a first session on one computer: you add a test "
+"image and a test sound, send them to the screen and the speakers, adjust "
+"them, and save your work. It takes about ten minutes. The next chapter, "
+"[Connecting computers](connecting.md), sends them to another computer."
+msgstr ""
+"Ce guide vous accompagne dans une première session sur un ordinateur : vous "
+"ajoutez une image et un son de test, les envoyez à l'écran et aux haut-"
+"parleurs, les ajustez, puis enregistrez votre travail. Comptez une dizaine "
+"de minutes. Le chapitre suivant, [Relier des ordinateurs](connecting.md), "
+"les envoie à un autre ordinateur."
+
+#: src/getting-started.md:8
+msgid ""
+"You need Scenic installed; see [Installation](installation.md). Nothing else "
+"is needed: the test image and sound are made by Scenic itself."
+msgstr ""
+"Il vous faut Scenic, installé ; voir [Installation](installation.md). Rien "
+"d'autre : l'image et le son de test sont produits par Scenic lui-même."
+
+#: src/getting-started.md:11
+msgid "1. The window"
+msgstr "1. La fenêtre"
+
+#: src/getting-started.md:13
+msgid "Start Scenic. The window opens on the **Matrix** page, still empty."
+msgstr ""
+"Lancez Scenic. La fenêtre s'ouvre sur la page **Matrice**, encore vide."
+
+#: src/getting-started.md:15
+msgid ""
+"![The Scenic window, with numbered callouts on its parts](images/guide/en/"
+"main-window.png)"
+msgstr ""
+"![La fenêtre de Scenic, ses parties numérotées](images/guide/fr/main-"
+"window.png)"
+
+#: src/getting-started.md:17
+msgid ""
+"**The pages:** **Matrix**, where you work; **Settings**; **Help**, with a "
+"link to this documentation."
+msgstr ""
+"**Les pages :** **Matrice**, où vous travaillez ; **Réglages** ; **Aide**, "
+"avec un lien vers cette documentation."
+
+#: src/getting-started.md:19
+msgid ""
+"**+ Sources** and **+ Destinations** add what Scenic receives and where it "
+"sends it."
+msgstr ""
+"**+ Sources** et **+ Destinations** ajoutent ce que Scenic reçoit et là où "
+"il l'envoie."
+
+#: src/getting-started.md:21
+msgid ""
+"**The scenes:** sets of connections you can switch between. There is one to "
+"begin with, **Scene 1**."
+msgstr ""
+"**Les scènes :** des ensembles de connexions entre lesquels passer. Il y en "
+"a une au départ, **Scène 1**."
+
+#: src/getting-started.md:23
+msgid "**Undo** and **Redo**."
+msgstr "**Annuler** et **Rétablir**."
+
+#: src/getting-started.md:24
+msgid "**Peers:** the connection to other computers."
+msgstr "**Postes :** la connexion aux autres ordinateurs."
+
+#: src/getting-started.md:25
+msgid "**Session:** saving and opening your work."
+msgstr "**Session :** enregistrer et ouvrir votre travail."
+
+#: src/getting-started.md:26
+msgid "**The matrix:** sources will be rows, destinations columns."
+msgstr ""
+"**La matrice :** les sources en seront les lignes, les destinations les "
+"colonnes."
+
+#: src/getting-started.md:27
+msgid ""
+"**The status bar:** how busy the computer is, and how many sources, "
+"destinations and connections there are."
+msgstr ""
+"**La barre d'état :** la charge de l'ordinateur, et le nombre de sources, de "
+"destinations et de connexions."
+
+#: src/getting-started.md:30
+msgid "2. Add a source"
+msgstr "2. Ajouter une source"
+
+#: src/getting-started.md:32
+msgid ""
+"A **source** is anything that brings in images, sound or data: a camera, a "
+"microphone, a video file, a stream from another computer…"
+msgstr ""
+"Une **source** est tout ce qui apporte des images, du son ou des données : "
+"une caméra, un micro, un fichier vidéo, un flux venu d'un autre ordinateur…"
+
+#: src/getting-started.md:35
+msgid ""
+"Click **+ Sources**. The types of sources are grouped by category: point at "
+"**Utility**, then click **Video Test Pattern**."
+msgstr ""
+"Cliquez sur **+ Sources**. Les types de sources sont classés par catégorie : "
+"placez le pointeur sur **Utility**, puis cliquez sur **Mire vidéo**."
+
+#: src/getting-started.md:38
+msgid ""
+"![The + Sources menu, open on the Utility category](images/guide/en/sources-"
+"menu.png)"
+msgstr ""
+"![Le menu + Sources, ouvert sur la catégorie Utility](images/guide/fr/"
+"sources-menu.png)"
+
+#: src/getting-started.md:40
+msgid ""
+"The test pattern appears as the first row of the matrix, with a live "
+"thumbnail. Add an **Audio Test Signal** the same way: it plays a steady tone."
+msgstr ""
+"La mire apparaît en première ligne de la matrice, avec une vignette en "
+"direct. Ajoutez de la même façon un **Signal de test audio** : il joue une "
+"note continue."
+
+#: src/getting-started.md:43
+msgid ""
+"Your cameras are under **Video In** › **Camera**, and your microphones and "
+"sound cards under **Audio**. Every type is listed in [Node types](nodes.md)."
+msgstr ""
+"Vos caméras sont sous **Entrée vidéo** › **Caméra**, vos micros et cartes "
+"son sous **Audio**. Tous les types sont décrits dans [Types de nœuds]"
+"(nodes.md)."
+
+#: src/getting-started.md:47
+msgid "3. Add destinations"
+msgstr "3. Ajouter des destinations"
+
+#: src/getting-started.md:49
+msgid ""
+"A **destination** is where a source goes: a window on a screen, the "
+"speakers, a file, a live stream on the internet, another computer…"
+msgstr ""
+"Une **destination** est là où va une source : une fenêtre sur un écran, les "
+"haut-parleurs, un fichier, une diffusion en direct sur internet, un autre "
+"ordinateur…"
+
+#: src/getting-started.md:52
+msgid ""
+"Click **+ Destinations**, point at **Video Out** and click **Video "
+"Monitor**. A window opens to show the images it receives. Move it to a "
+"second screen if you have one."
+msgstr ""
+"Cliquez sur **+ Destinations**, placez le pointeur sur **Sortie vidéo** et "
+"cliquez sur **Moniteur vidéo**. Une fenêtre s'ouvre pour afficher les images "
+"qu'il reçoit. Placez-la sur un deuxième écran si vous en avez un."
+
+#: src/getting-started.md:55
+msgid ""
+"Click **+ Destinations** again, point at **Audio** and click **System audio "
+"output**: your computer's speakers or headphones."
+msgstr ""
+"Cliquez de nouveau sur **+ Destinations**, placez le pointeur sur **Audio** "
+"et cliquez sur **System audio output** : les haut-parleurs ou le casque de "
+"l'ordinateur."
+
+#: src/getting-started.md:58
+msgid ""
+"Some types need a few settings before they are created: a file name, an "
+"address, a stream name. Scenic then asks for them, as here for **Record to "
+"File**. You can change them later."
+msgstr ""
+"Certains types demandent quelques réglages avant d'être créés : un nom de "
+"fichier, une adresse, un nom de flux. Scenic vous les demande alors, comme "
+"ici pour **Enregistrer dans un fichier**. Vous pourrez les modifier ensuite."
+
+#: src/getting-started.md:62
+msgid ""
+"![The settings Scenic asks for before creating a Record to File destination]"
+"(images/guide/en/create-dialog.png)"
+msgstr ""
+"![Les réglages que Scenic demande avant de créer une destination Enregistrer "
+"dans un fichier](images/guide/fr/create-dialog.png)"
+
+#: src/getting-started.md:64
+msgid "4. Connect"
+msgstr "4. Connecter"
+
+#: src/getting-started.md:66
+msgid ""
+"Each cell of the matrix is where a source meets a destination. Click a cell "
+"to connect them, and click it again to disconnect them."
+msgstr ""
+"Chaque case de la matrice est la rencontre d'une source et d'une "
+"destination. Cliquez sur une case pour les connecter, et de nouveau pour les "
+"déconnecter."
+
+#: src/getting-started.md:69
+msgid ""
+"Click the cell where **Video Test Pattern** meets **Video Monitor**, then "
+"the one where **Audio Test Signal** meets **System audio output**."
+msgstr ""
+"Cliquez sur la case où **Mire vidéo** rencontre **Moniteur vidéo**, puis sur "
+"celle où **Signal de test audio** rencontre **System audio output**."
+
+#: src/getting-started.md:72
+msgid ""
+"![The matrix with two sources connected to two destinations](images/guide/en/"
+"first-connection.png)"
+msgstr ""
+"![La matrice, avec deux sources connectées à deux destinations](images/guide/"
+"fr/first-connection.png)"
+
+#: src/getting-started.md:74
+msgid ""
+"A source: its name, then **⤢** (a large preview), **✕** (remove it) and its "
+"thumbnail."
+msgstr ""
+"Une source : son nom, puis **⤢** (un grand aperçu), **✕** (la supprimer) et "
+"sa vignette."
+
+#: src/getting-started.md:76
+msgid "A destination."
+msgstr "Une destination."
+
+#: src/getting-started.md:77
+msgid ""
+"A connection: the test pattern now shows in the Video Monitor window, and "
+"you hear the tone."
+msgstr ""
+"Une connexion : la mire s'affiche maintenant dans la fenêtre du moniteur "
+"vidéo, et vous entendez la note."
+
+#: src/getting-started.md:80
+msgid ""
+"A source can go to as many destinations as you like. A destination can "
+"receive several sources: up to eight images are combined in one picture, and "
+"sounds are mixed. The cells where nothing can connect, such as a sound and a "
+"video window, stay empty."
+msgstr ""
+"Une source peut aller vers autant de destinations que vous voulez. Une "
+"destination peut recevoir plusieurs sources : jusqu'à huit images sont "
+"combinées en une seule, et les sons sont mélangés. Les cases où rien ne peut "
+"se connecter, comme un son et une fenêtre vidéo, restent vides."
+
+#: src/getting-started.md:85
+msgid "5. Adjust"
+msgstr "5. Ajuster"
+
+#: src/getting-started.md:87
+msgid ""
+"Click the name of **Video Test Pattern**. The **inspector** opens on the "
+"right with what can be adjusted on it: for video, its position, size, crop "
+"and colours; for sound, its volume. Every change shows at once."
+msgstr ""
+"Cliquez sur le nom de **Mire vidéo**. L'**inspecteur** s'ouvre à droite avec "
+"ce qui s'y règle : pour la vidéo, sa position, sa taille, son recadrage et "
+"ses couleurs ; pour le son, son volume. Chaque changement s'applique "
+"aussitôt."
+
+#: src/getting-started.md:91
+msgid ""
+"![The inspector of the video test pattern, with its controls](images/guide/"
+"en/inspector.png)"
+msgstr ""
+"![L'inspecteur de la mire vidéo, avec ses réglages](images/guide/fr/"
+"inspector.png)"
+
+#: src/getting-started.md:93
+msgid ""
+"**✕** at its top closes the inspector. The red **Delete** button at its "
+"bottom removes the source."
+msgstr ""
+"**✕**, en haut, ferme l'inspecteur. Le bouton rouge **Supprimer**, en bas, "
+"supprime la source."
+
+#: src/getting-started.md:96
+msgid ""
+"Every change you make, here or in the matrix, can be undone with **Ctrl+Z** "
+"(**⌘Z** on macOS) or the **↶** button."
+msgstr ""
+"Chaque changement, ici ou dans la matrice, s'annule avec **Ctrl+Z** (**⌘Z** "
+"sur macOS) ou le bouton **↶**."
+
+#: src/getting-started.md:99
+msgid ""
+"To look at a source closely, click its **⤢** button. Click anywhere to close "
+"the preview."
+msgstr ""
+"Pour regarder une source de près, cliquez sur son bouton **⤢**. Cliquez "
+"n'importe où pour fermer l'aperçu."
+
+#: src/getting-started.md:102
+msgid ""
+"![The preview of the test pattern, over the window](images/guide/en/"
+"preview.png)"
+msgstr ""
+"![L'aperçu de la mire, par-dessus la fenêtre](images/guide/fr/preview.png)"
+
+#: src/getting-started.md:104
+msgid "6. Scenes"
+msgstr "6. Les scènes"
+
+#: src/getting-started.md:106
+msgid ""
+"A **scene** is a set of connections. With several scenes, you can switch a "
+"whole set of connections in one click: from a rehearsal to the show, or from "
+"one part of a performance to the next."
+msgstr ""
+"Une **scène** est un ensemble de connexions. Avec plusieurs scènes, vous "
+"changez tout un ensemble de connexions d'un clic : de la répétition au "
+"spectacle, ou d'une partie d'une performance à la suivante."
+
+#: src/getting-started.md:110
+msgid "Double-click the **Scene 1** tab and name it, for instance _Rehearsal_."
+msgstr ""
+"Double-cliquez sur l'onglet **Scène 1** et nommez-le, par exemple "
+"_Répétition_."
+
+#: src/getting-started.md:111
+msgid ""
+"Click **+** next to it. The new scene starts with no connections: make the "
+"ones it needs, for instance only the tone to the speakers, and name it "
+"_Show_."
+msgstr ""
+"Cliquez sur **+** à côté. La nouvelle scène commence sans connexion : faites "
+"celles qu'il lui faut, par exemple seulement la note vers les haut-parleurs, "
+"et nommez-la _Spectacle_."
+
+#: src/getting-started.md:114 src/usage.md:41
+msgid "Click a tab to switch to its connections."
+msgstr "Cliquez sur un onglet pour passer à ses connexions."
+
+#: src/getting-started.md:116
+msgid ""
+"![Two scenes: in the Show scene, only the tone is connected](images/guide/en/"
+"scenes.png)"
+msgstr ""
+"![Deux scènes : dans la scène Spectacle, seule la note est connectée](images/"
+"guide/fr/scenes.png)"
+
+#: src/getting-started.md:118
+msgid ""
+"Scenes only change the connections. The sources and destinations stay the "
+"same in every scene."
+msgstr ""
+"Les scènes ne changent que les connexions. Les sources et les destinations "
+"sont les mêmes dans toutes les scènes."
+
+#: src/getting-started.md:121
+msgid "7. Save"
+msgstr "7. Enregistrer"
+
+#: src/getting-started.md:123
+msgid ""
+"Click **Session** › **Save…** and give your session a name. A session holds "
+"everything: the sources and destinations with their settings, the "
+"connections and the scenes. **Ctrl+S** (**⌘S** on macOS) saves it again "
+"later."
+msgstr ""
+"Cliquez sur **Session** › **Enregistrer…** et donnez un nom à votre session. "
+"Une session contient tout : les sources et les destinations avec leurs "
+"réglages, les connexions et les scènes. **Ctrl+S** (**⌘S** sur macOS) "
+"l'enregistre de nouveau par la suite."
+
+#: src/getting-started.md:128
+msgid ""
+"**Session** › **Load** reopens a saved session, and **New session** starts "
+"from an empty matrix."
+msgstr ""
+"**Session** › **Charger** rouvre une session enregistrée, et **Nouvelle "
+"session** repart d'une matrice vide."
+
+#: src/getting-started.md:131
+msgid ""
+"![The Session menu, with the saved session under Load](images/guide/en/"
+"session-menu.png)"
+msgstr ""
+"![Le menu Session, avec la session enregistrée sous Charger](images/guide/fr/"
+"session-menu.png)"
+
+#: src/getting-started.md:133
+msgid ""
+"Sessions are kept in the `Documents/Scenic/sessions` folder of your home "
+"folder: copy them there to move them to another computer."
+msgstr ""
+"Les sessions sont rangées dans le dossier `Documents/Scenic/sessions` de "
+"votre dossier personnel : copiez-les là pour les passer à un autre "
+"ordinateur."
+
+#: src/getting-started.md:136
+msgid "What next"
+msgstr "Et ensuite"
+
+#: src/getting-started.md:138
+msgid ""
+"[Connecting computers](connecting.md): send images and sound between "
+"computers, in the same room or across the world."
+msgstr ""
+"[Relier des ordinateurs](connecting.md) : envoyer images et son d'un "
+"ordinateur à l'autre, dans la même salle ou à l'autre bout du monde."
+
+#: src/getting-started.md:140
+msgid "[Using Scenic](usage.md): every part of the interface, in detail."
+msgstr "[Utiliser Scenic](usage.md) : chaque partie de l'interface, en détail."
+
+#: src/getting-started.md:141
+msgid "[Node types](nodes.md): all the sources and destinations."
+msgstr "[Types de nœuds](nodes.md) : toutes les sources et destinations."
+
+#: src/connecting.md:3
+msgid ""
+"This chapter connects two computers running Scenic, so that each can send "
+"images and sound to the other. The computers are called _studio-a_ and "
+"_studio-b_ here. The same steps work for three computers or more: every "
+"computer sees the streams of all the others."
+msgstr ""
+"Ce chapitre relie deux ordinateurs qui font tourner Scenic, pour que chacun "
+"puisse envoyer images et son à l'autre. Ils s'appellent ici _studio-a_ et "
+"_studio-b_. Les mêmes étapes valent pour trois ordinateurs ou plus : chacun "
+"voit les flux de tous les autres."
+
+#: src/connecting.md:8
+msgid ""
+"Start with [Getting started](getting-started.md) if you have not used Scenic "
+"yet."
+msgstr ""
+"Commencez par [Premiers pas](getting-started.md) si vous n'avez pas encore "
+"utilisé Scenic."
+
+#: src/connecting.md:11
+msgid "How it works"
+msgstr "Le principe"
+
+#: src/connecting.md:13
+msgid ""
+"![studio-a and studio-b find each other through a signalling server, then "
+"exchange images and sound directly](images/guide/en/connecting.svg)"
+msgstr ""
+"![studio-a et studio-b se trouvent par un serveur de signalisation, puis "
+"échangent images et son directement](images/guide/fr/connecting.svg)"
+
+#: src/connecting.md:15
+msgid ""
+"Each computer connects to a **signalling server**, which tells it which "
+"streams the other computers offer. It only carries these introductions: very "
+"little data, and none of the images or sound."
+msgstr ""
+"Chaque ordinateur se connecte à un **serveur de signalisation**, qui lui "
+"indique les flux qu'offrent les autres. Il ne sert qu'à ces présentations : "
+"très peu de données, et aucune image ni aucun son."
+
+#: src/connecting.md:18
+msgid ""
+"The images and sound then go directly from one computer to the other, over "
+"WebRTC, the technology of video calls in web browsers."
+msgstr ""
+"Les images et le son vont ensuite directement d'un ordinateur à l'autre, par "
+"WebRTC, la technologie des appels vidéo dans les navigateurs web."
+
+#: src/connecting.md:21
+msgid ""
+"So you need one signalling server, which all the computers can reach. It can "
+"run on one of them, or on any other computer of the network."
+msgstr ""
+"Il faut donc un serveur de signalisation, joignable par tous les "
+"ordinateurs. Il peut tourner sur l'un d'eux, ou sur n'importe quel autre "
+"ordinateur du réseau."
+
+#: src/connecting.md:24
+msgid "Before you start"
+msgstr "Avant de commencer"
+
+#: src/connecting.md:26
+msgid "**Scenic** on each computer; see [Installation](installation.md)."
+msgstr ""
+"**Scenic** sur chaque ordinateur ; voir [Installation](installation.md)."
+
+#: src/connecting.md:27
+msgid ""
+"**A network between them.** For a first try, put the computers on the same "
+"network, for instance the same Wi-Fi or the same switch. Across the "
+"internet, see [Over the internet](#over-the-internet) below."
+msgstr ""
+"**Un réseau entre eux.** Pour un premier essai, mettez les ordinateurs sur "
+"le même réseau, par exemple le même Wi-Fi ou le même commutateur. Par "
+"internet, voir [Par internet](#par-internet) plus bas."
+
+#: src/connecting.md:30
+msgid ""
+"**The address of the computer running the server**, its IP address on the "
+"network, for instance `192.168.1.20`:"
+msgstr ""
+"**L'adresse de l'ordinateur qui fait tourner le serveur**, son adresse IP "
+"sur le réseau, par exemple `192.168.1.20` :"
+
+#: src/connecting.md:32
+msgid "**Windows:** run `ipconfig` in a terminal and read the _IPv4 Address_;"
+msgstr ""
+"**Windows :** lancez `ipconfig` dans un terminal et lisez l'_Adresse IPv4_ ;"
+
+#: src/connecting.md:33
+msgid ""
+"**macOS:** **System Settings** › **Network**, then the connection in use;"
+msgstr ""
+"**macOS :** **Réglages Système** › **Réseau**, puis la connexion utilisée ;"
+
+#: src/connecting.md:34
+msgid "**Linux:** run `hostname -I`, or `ip address`, in a terminal."
+msgstr "**Linux :** lancez `hostname -I`, ou `ip address`, dans un terminal."
+
+#: src/connecting.md:36
+msgid "1. Start the signalling server"
+msgstr "1. Lancer le serveur de signalisation"
+
+#: src/connecting.md:38
+msgid ""
+"The signalling server is `gst-webrtc-signalling-server`, from the GStreamer "
+"project. It does not come with Scenic. To install it:"
+msgstr ""
+"Le serveur de signalisation est `gst-webrtc-signalling-server`, du projet "
+"GStreamer. Il n'est pas fourni avec Scenic. Pour l'installer :"
+
+#: src/connecting.md:41
+msgid "**On any system,** with [Rust](https://rustup.rs) installed:"
+msgstr "**Sur tout système,** avec [Rust](https://rustup.rs) installé :"
+
+#: src/connecting.md:47
+msgid "**On Arch Linux:** the `gst-webrtc-signalling-server` package."
+msgstr "**Sur Arch Linux :** le paquet `gst-webrtc-signalling-server`."
+
+#: src/connecting.md:49
+msgid "Then start it on the computer you chose, and leave it running:"
+msgstr "Lancez-le ensuite sur l'ordinateur choisi, et laissez-le tourner :"
+
+#: src/connecting.md:55
+msgid ""
+"`--host 0.0.0.0` lets the other computers reach it; port `8443` is the one "
+"Scenic expects by default."
+msgstr ""
+"`--host 0.0.0.0` permet aux autres ordinateurs de le joindre ; le port "
+"`8443` est celui qu'attend Scenic par défaut."
+
+#: src/connecting.md:58
+msgid ""
+"If the computer asks whether to let the program accept incoming connections, "
+"answer yes. Otherwise allow TCP port `8443` in its firewall."
+msgstr ""
+"Si l'ordinateur demande s'il faut autoriser le programme à accepter des "
+"connexions entrantes, répondez oui. Sinon, ouvrez le port TCP `8443` dans "
+"son pare-feu."
+
+#: src/connecting.md:61
+msgid "2. Set up each computer"
+msgstr "2. Régler chaque ordinateur"
+
+#: src/connecting.md:63
+msgid ""
+"On each computer, open the **Settings** page and fill in, under "
+"**Telepresence**:"
+msgstr ""
+"Sur chaque ordinateur, ouvrez la page **Réglages** et remplissez, sous "
+"**Téléprésence** :"
+
+#: src/connecting.md:66
+msgid ""
+"**Peer name:** a name for this computer, which the others see, for instance "
+"`studio-a` on one and `studio-b` on the other;"
+msgstr ""
+"**Nom du poste :** un nom pour cet ordinateur, que les autres voient, par "
+"exemple `studio-a` sur l'un et `studio-b` sur l'autre ;"
+
+#: src/connecting.md:68
+msgid ""
+"**Signalling server:** `ws://` followed by the server's address and port, "
+"for instance `ws://192.168.1.20:8443`. The computer running the server can "
+"use its own address too."
+msgstr ""
+"**Serveur de signalisation :** `ws://` suivi de l'adresse et du port du "
+"serveur, par exemple `ws://192.168.1.20:8443`. L'ordinateur qui fait tourner "
+"le serveur peut aussi utiliser sa propre adresse."
+
+#: src/connecting.md:72
+msgid ""
+"![The Settings page, with the peer name and the signalling server filled in]"
+"(images/guide/en/settings.png)"
+msgstr ""
+"![La page Réglages, avec le nom du poste et le serveur de signalisation "
+"remplis](images/guide/fr/settings.png)"
+
+#: src/connecting.md:74
+msgid "Changes are kept as soon as you leave a field."
+msgstr "Les changements sont gardés dès que vous quittez un champ."
+
+#: src/connecting.md:76
+msgid "3. Connect, publish and subscribe"
+msgstr "3. Se connecter, publier et s'abonner"
+
+#: src/connecting.md:78
+msgid "Do this on each computer."
+msgstr "Faites-le sur chaque ordinateur."
+
+#: src/connecting.md:80
+msgid ""
+"![The Peers panel, connected, with numbered callouts](images/guide/en/peers-"
+"panel.png)"
+msgstr ""
+"![Le panneau Postes, connecté, ses parties numérotées](images/guide/fr/peers-"
+"panel.png)"
+
+#: src/connecting.md:82
+msgid ""
+"Click **Peers** at the top right, then **Connect**. The dot turns green, and "
+"the dot on the **Peers** button too."
+msgstr ""
+"Cliquez sur **Postes** en haut à droite, puis sur **Connecter**. Le point "
+"devient vert, comme celui du bouton **Postes**."
+
+#: src/connecting.md:84
+msgid ""
+"To send images to the others, click **Video** under **Publish**. A "
+"destination named **Publish video0** appears in the matrix: connect a source "
+"to it, such as your camera, as in [Getting started](getting-started.md#4-"
+"connect). Click **Audio** to send sound the same way."
+msgstr ""
+"Pour envoyer des images aux autres, cliquez sur **Vidéo** sous **Publier**. "
+"Une destination nommée **Publier video0** apparaît dans la matrice : "
+"connectez-y une source, comme votre caméra, ainsi que dans [Premiers pas]"
+"(getting-started.md#4-connecter). Cliquez sur **Audio** pour envoyer du son "
+"de la même façon."
+
+#: src/connecting.md:89
+msgid ""
+"Under **Subscribe**, every stream offered on the server is listed, with the "
+"name of the computer that offers it. Click **+** on a stream of the other "
+"computer: it becomes a source of your matrix, named after the computer and "
+"the stream, such as **studio-b / video0**. Your own streams are listed too."
+msgstr ""
+"Sous **S'abonner** sont listés tous les flux offerts sur le serveur, avec le "
+"nom de l'ordinateur qui les offre. Cliquez sur **+** sur un flux de l'autre "
+"ordinateur : il devient une source de votre matrice, nommée d'après "
+"l'ordinateur et le flux, comme **studio-b / video0**. Vos propres flux sont "
+"aussi listés."
+
+#: src/connecting.md:95
+msgid ""
+"Close the panel with **✕**. The streams of the other computer are now "
+"sources like any other: connect them to a Video Monitor, to the speakers, to "
+"a recording or to a live stream."
+msgstr ""
+"Fermez le panneau avec **✕**. Les flux de l'autre ordinateur sont maintenant "
+"des sources comme les autres : connectez-les à un moniteur vidéo, aux haut-"
+"parleurs, à un enregistrement ou à une diffusion en direct."
+
+#: src/connecting.md:99
+msgid ""
+"![The matrix of studio-a: the image and sound of studio-b are sources, "
+"connected to the monitor and the speakers, and the test pattern goes to "
+"studio-b](images/guide/en/remote-in-matrix.png)"
+msgstr ""
+"![La matrice de studio-a : l'image et le son de studio-b sont des sources, "
+"connectées au moniteur et aux haut-parleurs, et la mire part vers studio-b]"
+"(images/guide/fr/remote-in-matrix.png)"
+
+#: src/connecting.md:101
+msgid ""
+"Here studio-a shows studio-b's image in its Video Monitor and plays its "
+"sound, while sending its own test pattern to studio-b."
+msgstr ""
+"Ici, studio-a affiche l'image de studio-b dans son moniteur vidéo et joue "
+"son son, tout en envoyant sa propre mire à studio-b."
+
+#: src/connecting.md:104
+msgid "Over the internet"
+msgstr "Par internet"
+
+#: src/connecting.md:106
+msgid ""
+"Between distant sites, the computers are usually behind routers that keep "
+"them from reaching each other directly. Two more servers help:"
+msgstr ""
+"Entre des sites éloignés, les ordinateurs sont en général derrière des "
+"routeurs qui les empêchent de se joindre directement. Deux autres serveurs "
+"aident :"
+
+#: src/connecting.md:109
+msgid ""
+"**STUN** lets each computer learn its address as seen from the internet. "
+"Scenic uses a public one by default."
+msgstr ""
+"**STUN** permet à chaque ordinateur de connaître son adresse vue d'internet. "
+"Scenic en utilise un public par défaut."
+
+#: src/connecting.md:111
+msgid ""
+"**TURN** relays the images and sound when no direct path exists. You need "
+"one of your own, such as [coturn](https://github.com/coturn/coturn)."
+msgstr ""
+"**TURN** relaie les images et le son quand aucun chemin direct n'existe. Il "
+"vous en faut un à vous, comme [coturn](https://github.com/coturn/coturn)."
+
+#: src/connecting.md:114
+msgid ""
+"The signalling server must also be reachable from every site, for instance "
+"on a server on the internet. Set the addresses in **Settings**; see "
+"[Telepresence](telepresence.md#stun-and-turn)."
+msgstr ""
+"Le serveur de signalisation doit aussi être joignable depuis chaque site, "
+"par exemple sur un serveur sur internet. Indiquez les adresses dans "
+"**Réglages** ; voir [Téléprésence](telepresence.md#stun-et-turn)."
+
+#: src/connecting.md:118
+msgid ""
+"The signalling server lets anyone who reaches it see and receive the "
+"streams. Run it on a network you trust."
+msgstr ""
+"Le serveur de signalisation laisse quiconque le joint voir et recevoir les "
+"flux. Faites-le tourner sur un réseau de confiance."
+
+#: src/connecting.md:121
+msgid "When it does not work"
+msgstr "Quand ça ne marche pas"
+
+#: src/connecting.md:123
+msgid "What you see"
+msgstr "Ce que vous voyez"
+
+#: src/connecting.md:123
+msgid "What to check"
+msgstr "Ce qu'il faut vérifier"
+
+#: src/connecting.md:125
+msgid "A message _cannot reach_ the server when you click **Connect**"
+msgstr ""
+"Un message _impossible de joindre_ le serveur quand vous cliquez sur "
+"**Connecter**"
+
+#: src/connecting.md:125
+msgid ""
+"The address in **Settings**: `ws://`, the right IP address, the port. The "
+"server must be running, and the firewall of its computer must let port "
+"`8443` through."
+msgstr ""
+"L'adresse dans **Réglages** : `ws://`, la bonne adresse IP, le port. Le "
+"serveur doit tourner, et le pare-feu de son ordinateur doit laisser passer "
+"le port `8443`."
+
+#: src/connecting.md:126
+msgid "_the peer list needs a ws://host:port address_"
+msgstr "_la liste des postes demande une adresse ws://hôte:port_"
+
+#: src/connecting.md:126
+msgid ""
+"The address must have the form `ws://192.168.1.20:8443`, without `wss://` or "
+"a path."
+msgstr ""
+"L'adresse doit avoir la forme `ws://192.168.1.20:8443`, sans `wss://` ni "
+"chemin."
+
+#: src/connecting.md:127
+msgid "**Connect** works, but the other computer's streams are not listed"
+msgstr ""
+"**Connecter** fonctionne, mais les flux de l'autre ordinateur ne sont pas "
+"listés"
+
+#: src/connecting.md:127
+msgid ""
+"Both computers must use the same signalling server, and the other one must "
+"have clicked **Video** or **Audio** under **Publish**."
+msgstr ""
+"Les deux ordinateurs doivent utiliser le même serveur de signalisation, et "
+"l'autre doit avoir cliqué sur **Vidéo** ou **Audio** sous **Publier**."
+
+#: src/connecting.md:128
+msgid "The stream is listed and added, but stays black or silent"
+msgstr "Le flux est listé et ajouté, mais reste noir ou muet"
+
+#: src/connecting.md:128
+msgid ""
+"Something must be connected to the other computer's **Publish** destination. "
+"Across networks, see [Over the internet](#over-the-internet)."
+msgstr ""
+"Quelque chose doit être connecté à la destination **Publier** de l'autre "
+"ordinateur. Entre réseaux différents, voir [Par internet](#par-internet)."
+
+#: src/connecting.md:129
+msgid "The image is late or jerky"
+msgstr "L'image est en retard ou saccadée"
+
+#: src/connecting.md:129
+msgid ""
+"The network or the computer is too slow. With the **Automatic** video "
+"encoder, the default, Scenic lowers the quality to fit the connection by "
+"itself. With another encoder, lower the **Bitrate** of the Publish "
+"destination in its inspector; see [Telepresence](telepresence.md#publishing)."
+msgstr ""
+"Le réseau ou l'ordinateur est trop lent. Avec l'encodeur vidéo "
+"**Automatique**, celui par défaut, Scenic baisse lui-même la qualité selon "
+"la connexion. Avec un autre encodeur, baissez le **Débit** de la destination "
+"Publier dans son inspecteur ; voir [Téléprésence](telepresence.md#publier)."
+
+#: src/connecting.md:131
+msgid ""
+"To watch the streams in a web browser instead, see [Streaming to a browser]"
+"(browser.md)."
+msgstr ""
+"Pour regarder les flux dans un navigateur web, voir [Diffuser vers un "
+"navigateur](browser.md)."
 
 #: src/usage.md:3
 msgid "The matrix"
@@ -305,10 +1132,6 @@ msgid "The tabs above the matrix are scenes, each a set of connections."
 msgstr ""
 "Les onglets au-dessus de la matrice sont les scènes, chacune un ensemble de "
 "connexions."
-
-#: src/usage.md:41
-msgid "Click a tab to switch to its connections."
-msgstr "Cliquez sur un onglet pour passer à ses connexions."
 
 #: src/usage.md:42
 msgid "Double-click a tab to rename it."
@@ -444,11 +1267,18 @@ msgid "Connecting"
 msgstr "Se connecter"
 
 #: src/telepresence.md:15
+msgid ""
+"[Connecting computers](connecting.md) explains these steps in detail, with "
+"pictures."
+msgstr ""
+"[Relier des ordinateurs](connecting.md) détaille ces étapes, en images."
+
+#: src/telepresence.md:18
 msgid "Run a signalling server, or get the address of one:"
 msgstr ""
 "Lancez un serveur de signalisation, ou obtenez l'adresse d'un serveur :"
 
-#: src/telepresence.md:21
+#: src/telepresence.md:24
 msgid ""
 "In **Settings**, set the **Signalling server** (e.g. `ws://"
 "192.168.1.20:8443`) and a **Peer name**, which other peers see."
@@ -457,15 +1287,15 @@ msgstr ""
 "`ws://192.168.1.20:8443`) et un **Nom du poste**, que voient les autres "
 "postes."
 
-#: src/telepresence.md:23
+#: src/telepresence.md:26
 msgid "Open the **Peers** panel and click **Connect**."
 msgstr "Ouvrez le panneau **Postes** et cliquez sur **Connecter**."
 
-#: src/telepresence.md:25
+#: src/telepresence.md:28
 msgid "Publishing"
 msgstr "Publier"
 
-#: src/telepresence.md:27
+#: src/telepresence.md:30
 msgid ""
 "Under **Publish**, **Video** and **Audio** each add a destination to the "
 "matrix. Whatever is connected to it is sent to the peers that subscribe. The "
@@ -477,11 +1307,11 @@ msgstr ""
 "destinations **Publier en WebRTC** du menu **+ Destinations** font de même, "
 "avec un nom de flux de votre choix."
 
-#: src/telepresence.md:32
+#: src/telepresence.md:35
 msgid "Video is sent as H.264 and audio as stereo Opus."
 msgstr "La vidéo est envoyée en H.264 et l'audio en Opus stéréo."
 
-#: src/telepresence.md:34
+#: src/telepresence.md:37
 msgid ""
 "The **Video encoder** setting of a video destination chooses how. With "
 "**Automatic**, the default, each viewer gets an encoding of their own, whose "
@@ -497,17 +1327,17 @@ msgstr ""
 "**Automatique**, le réglage par défaut, chaque spectateur reçoit son propre "
 "encodage, dont le débit s'adapte à sa connexion. Les autres choix, x264 ou "
 "l'encodeur matériel de l'ordinateur (VideoToolbox sur macOS, NVIDIA NVENC, "
-"VA-API sur Linux, Media Foundation sur Windows), encodent une seule fois pour "
-"tous les spectateurs au **Débit** indiqué : la charge de l'ordinateur ne "
-"croît plus avec le nombre de spectateurs, mais un spectateur à la connexion "
-"lente reçoit le même flux que les autres. Sur macOS, Automatique encode avec "
-"x264 : GStreamer ne sait pas encore le faire avec VideoToolbox."
+"VA-API sur Linux, Media Foundation sur Windows), encodent une seule fois "
+"pour tous les spectateurs au **Débit** indiqué : la charge de l'ordinateur "
+"ne croît plus avec le nombre de spectateurs, mais un spectateur à la "
+"connexion lente reçoit le même flux que les autres. Sur macOS, Automatique "
+"encode avec x264 : GStreamer ne sait pas encore le faire avec VideoToolbox."
 
-#: src/telepresence.md:43
+#: src/telepresence.md:46
 msgid "Subscribing"
 msgstr "S'abonner"
 
-#: src/telepresence.md:45
+#: src/telepresence.md:48
 msgid ""
 "The **Peers** panel lists the streams published on the server. **+** on a "
 "stream adds it to the matrix as a source."
@@ -515,58 +1345,58 @@ msgstr ""
 "Le panneau **Postes** liste les flux publiés sur le serveur. **+** sur un "
 "flux l'ajoute à la matrice comme source."
 
-#: src/telepresence.md:48
+#: src/telepresence.md:51
 msgid "STUN and TURN"
 msgstr "STUN et TURN"
 
-#: src/telepresence.md:50
+#: src/telepresence.md:53
 msgid "When peers are on different networks, set these in **Settings**:"
 msgstr ""
 "Quand les postes sont sur des réseaux différents, renseignez ceci dans "
 "**Réglages** :"
 
-#: src/telepresence.md:52
+#: src/telepresence.md:55
 msgid "Setting"
 msgstr "Réglage"
 
-#: src/telepresence.md:52
+#: src/telepresence.md:55
 msgid "Example"
 msgstr "Exemple"
 
-#: src/telepresence.md:52
+#: src/telepresence.md:55
 msgid "Notes"
 msgstr "Remarques"
 
-#: src/telepresence.md:54 src/browser.md:49
+#: src/telepresence.md:57 src/browser.md:49
 msgid "STUN server"
 msgstr "Serveur STUN"
 
-#: src/telepresence.md:54
+#: src/telepresence.md:57
 msgid "`stun://stun.example.org:3478`"
 msgstr ""
 
-#: src/telepresence.md:54
+#: src/telepresence.md:57
 msgid "Empty: GStreamer's default, `stun://stun.l.google.com:19302`"
 msgstr ""
 "Vide : la valeur par défaut de GStreamer, `stun://stun.l.google.com:19302`"
 
-#: src/telepresence.md:55
+#: src/telepresence.md:58
 msgid "TURN server"
 msgstr "Serveur TURN"
 
-#: src/telepresence.md:55
+#: src/telepresence.md:58
 msgid "`turn://turn.example.org:3478`"
 msgstr ""
 
-#: src/telepresence.md:55
+#: src/telepresence.md:58
 msgid "`turns://` for TURN over TLS. Empty: no relay"
 msgstr "`turns://` pour TURN sur TLS. Vide : pas de relais"
 
-#: src/telepresence.md:56
+#: src/telepresence.md:59
 msgid "TURN username, password"
 msgstr "Identifiant et mot de passe TURN"
 
-#: src/telepresence.md:58
+#: src/telepresence.md:61
 msgid ""
 "They apply to WebRTC nodes created afterwards; to apply them to existing "
 "nodes, recreate them or reload the session. The credentials are stored in "
@@ -576,11 +1406,11 @@ msgstr ""
 "nœuds existants, recréez-les ou rechargez la session. Les identifiants sont "
 "conservés dans le fichier de réglages, jamais dans les sessions."
 
-#: src/telepresence.md:62
+#: src/telepresence.md:65
 msgid "Limits"
 msgstr "Limites"
 
-#: src/telepresence.md:64
+#: src/telepresence.md:67
 msgid ""
 "The signalling server is not authenticated: anyone who can reach it can list "
 "and watch the streams. Run it on a trusted network."
@@ -589,18 +1419,18 @@ msgstr ""
 "joindre peut lister et regarder les flux. Faites-le tourner sur un réseau de "
 "confiance."
 
-#: src/telepresence.md:66
+#: src/telepresence.md:69
 msgid "Only static TURN credentials are supported."
 msgstr "Seuls les identifiants TURN fixes sont pris en charge."
 
-#: src/telepresence.md:67
+#: src/telepresence.md:70
 msgid ""
 "The **Peers** panel lists streams from a plain `ws://host:port` signalling "
 "server. WebRTC nodes created by hand (the **WebRTC Publish** destinations) "
 "accept any signalling address, `wss://` and paths included."
 msgstr ""
-"Le panneau **Postes** liste les flux d'un serveur de signalisation en "
-"`ws://hôte:port` simple. Les nœuds WebRTC créés à la main (les destinations "
+"Le panneau **Postes** liste les flux d'un serveur de signalisation en `ws://"
+"hôte:port` simple. Les nœuds WebRTC créés à la main (les destinations "
 "**Publier en WebRTC**) acceptent toute adresse de signalisation, `wss://` et "
 "chemins compris."
 
@@ -1545,3 +2375,31 @@ msgstr ""
 #: src/development.md:134
 msgid "then translate the new and fuzzy entries of `po/fr.po`."
 msgstr "puis traduisez les entrées nouvelles et approximatives de `po/fr.po`."
+
+#: src/development.md:136
+msgid ""
+"The screenshots of [Getting started](getting-started.md) and [Connecting "
+"computers](connecting.md) are taken from a package, in each language, by "
+"`tools/scenarios/docs-shots.qml`:"
+msgstr ""
+"Les captures d'écran de [Premiers pas](getting-started.md) et de [Relier des "
+"ordinateurs](connecting.md) sont prises sur un paquet, dans chaque langue, "
+"par `tools/scenarios/docs-shots.qml` :"
+
+#: src/development.md:145
+msgid ""
+"It writes `docs/src/images/guide/<language>/`, and needs Xvfb, xdotool, "
+"ImageMagick and `gst-webrtc-signalling-server`. The window is drawn on a "
+"private Xvfb display, with no access to the desktop's session. The script "
+"simulates the second computer, studio-b. Retake them when the interface "
+"changes; if a step's buttons move, so must the numbered callouts, whose "
+"positions are at the end of the script. The diagram, `connecting.svg`, is "
+"drawn by hand, one file per language."
+msgstr ""
+"Il écrit `docs/src/images/guide/<langue>/`, et demande Xvfb, xdotool, "
+"ImageMagick et `gst-webrtc-signalling-server`. La fenêtre est dessinée sur "
+"un affichage Xvfb privé, sans accès à la session du bureau. Le script simule "
+"le second ordinateur, studio-b. Reprenez-les quand l'interface change ; si "
+"les boutons d'une étape bougent, les repères numérotés doivent suivre : "
+"leurs positions sont à la fin du script. Le schéma, `connecting.svg`, est "
+"dessiné à la main, un fichier par langue."
