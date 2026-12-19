@@ -320,14 +320,14 @@ msgid ""
 "**Utility**, then click **Video Test Pattern**."
 msgstr ""
 "Cliquez sur **+ Sources**. Les types de sources sont classés par catégorie : "
-"placez le pointeur sur **Utility**, puis cliquez sur **Mire vidéo**."
+"placez le pointeur sur **Utilitaires**, puis cliquez sur **Mire vidéo**."
 
 #: src/getting-started.md:38
 msgid ""
 "![The + Sources menu, open on the Utility category](images/guide/en/sources-"
 "menu.png)"
 msgstr ""
-"![Le menu + Sources, ouvert sur la catégorie Utility](images/guide/fr/"
+"![Le menu + Sources, ouvert sur la catégorie Utilitaires](images/guide/fr/"
 "sources-menu.png)"
 
 #: src/getting-started.md:40
@@ -377,7 +377,7 @@ msgid ""
 "output**: your computer's speakers or headphones."
 msgstr ""
 "Cliquez de nouveau sur **+ Destinations**, placez le pointeur sur **Audio** "
-"et cliquez sur **System audio output** : les haut-parleurs ou le casque de "
+"et cliquez sur **Sortie audio système** : les haut-parleurs ou le casque de "
 "l'ordinateur."
 
 #: src/getting-started.md:58
@@ -417,7 +417,7 @@ msgid ""
 "the one where **Audio Test Signal** meets **System audio output**."
 msgstr ""
 "Cliquez sur la case où **Mire vidéo** rencontre **Moniteur vidéo**, puis sur "
-"celle où **Signal de test audio** rencontre **System audio output**."
+"celle où **Signal de test audio** rencontre **Sortie audio système**."
 
 #: src/getting-started.md:72
 msgid ""
