@@ -158,7 +158,7 @@ QtObject {
         "Stream URL": "URL du flux",
         "SRT URI": "URI SRT",
         "Signalling URI": "URI de signalisation",
-        "Automatic (adapts to each viewer)": "Automatique (s'adapte à chaque spectateur)",
+        "Adaptive": "Adaptatif",
         "Bitrate (kbit/s)": "Débit (kbit/s)",
         "Producer id": "Identifiant du producteur",
         "Choose file": "Choisir un fichier",

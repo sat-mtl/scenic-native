@@ -126,7 +126,7 @@ a server on the internet. Set the addresses in **Settings**; see
 | *the peer list needs a ws://host:port address* | The address must have the form `ws://192.168.1.20:8443`, without `wss://` or a path. |
 | **Connect** works, but the other computer's streams are not listed | Both computers must use the same signalling server, and the other one must have clicked **Video** or **Audio** under **Publish**. |
 | The stream is listed and added, but stays black or silent | Something must be connected to the other computer's **Publish** destination. Across networks, see [Over the internet](#over-the-internet). |
-| The image is late or jerky | The network or the computer is too slow. With the **Automatic** video encoder, the default, Scenic lowers the quality to fit the connection by itself. With another encoder, lower the **Bitrate** of the Publish destination in its inspector; see [Telepresence](telepresence.md#publishing). |
+| The image is late or jerky | The network or the computer is too slow. With the **Adaptive** video encoder, the default, Scenic lowers the quality to fit the connection by itself. With another encoder, lower the **Bitrate** of the Publish destination in its inspector; see [Telepresence](telepresence.md#publishing). |
 
 To watch the streams in a web browser instead, see
 [Streaming to a browser](browser.md).
