@@ -35,13 +35,13 @@ with a stream name of your choice.
 Video is sent as H.264 and audio as stereo Opus.
 
 The **Video encoder** setting of a video destination chooses how. With
-**Automatic**, the default, each viewer gets an encoding of their own, whose
+**Adaptive**, the default, each viewer gets an encoding of their own, whose
 bitrate adapts to their connection. The other choices, x264 or the computer's
 hardware encoder (VideoToolbox on macOS, NVIDIA NVENC, VA-API on Linux, Media
 Foundation on Windows), encode once for every viewer at the **Bitrate** given:
 the computer's load no longer grows with the number of viewers, but a viewer
 with a slow connection gets the same stream as the others. On macOS,
-Automatic encodes with x264: GStreamer cannot yet do so with VideoToolbox.
+Adaptive encodes with x264: GStreamer cannot yet do so with VideoToolbox.
 
 ## Subscribing
 
