@@ -12,6 +12,9 @@ GStreamer 1.26 or later with gst-plugins-rs; see
 
 ## Connecting
 
+[Connecting computers](connecting.md) explains these steps in detail, with
+pictures.
+
 1. Run a signalling server, or get the address of one:
 
    ```sh

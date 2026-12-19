@@ -25,3 +25,7 @@ columns, and clicking a cell connects them.
 - Every edit can be undone.
 
 The interface is available in English and French.
+
+New to Scenic? [Getting started](getting-started.md) takes you through a first
+session, and [Connecting computers](connecting.md) through sending images and
+sound to another computer.
