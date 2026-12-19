@@ -155,7 +155,10 @@ Item {
     Timer {
         id: delay
         property var callback
-        onTriggered: callback()
+        onTriggered: {
+            const done = callback
+            done()
+        }
     }
 
     // built once the language is set, as the labels it looks for depend on it
